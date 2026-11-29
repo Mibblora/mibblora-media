@@ -19,3 +19,21 @@ Peers
 Potential partners
 - @thetututeacher: teacher and author, picture-book reviews, pre-K read-alouds. Source: weareteachers.com, booksforward.com
 - @librarymombooks: former school librarian, curated kids' book lists. Source: booksforward.com, growingbookbybook.com
+
+## 2026-11-29
+
+Reach
+- @prekpages: big pre-K teacher account (Pre-K Pages), classroom activities and themes. Source: notimeforflashcards.com
+- @fantasticfunandlearning: preschool activities, crafts and printables. Source: notimeforflashcards.com
+- @katie.preschoolinspirations: preschool ideas and themes (Preschool Inspirations). Source: notimeforflashcards.com
+- @iheartcraftythings: seasonal kids' crafts for early elementary. Source: kindercraze.com
+- @babylibrarians: children's book news and reviews (Book Riot writers). Source: bookriot.com
+
+Peers
+- @story.baskets: story baskets, picture book plus hands-on activity. Source: growingbookbybook.com
+- @picturebookplaydate: styled picture book setups. Source: booksforward.com
+- @mystorytimecorner: Erin Buhr, author (A Read A Day), storytime ideas. Source: growingbookbybook.com
+
+Potential partners
+- @noodlenutskidsbooks: reviews new picture books. Source: bookriot.com
+- @whatshouldireadtomykid: literacy specialist and mom, kids' book recs. Source: booksforward.com
