@@ -269,5 +269,59 @@
   "reel_manual": false,
   "file": "stories/2026-11-28/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-11-29",
+  "format": "reel",
+  "book": "christmas-stars",
+  "idea": "First Sunday of Advent: the Christmas star story (4 Advent Sundays = 4 stories)",
+  "hook": "4 Advent Sundays. 4 star stories.",
+  "hook_formula": 3,
+  "pages_used": [
+   4,
+   10,
+   34,
+   58,
+   74,
+   49,
+   "cover"
+  ],
+  "caption": "4 Advent Sundays, 4 cozy Christmas star stories 🌟\n\nRead one story each Sunday of Advent, then let your little one color the matching pages. A calm Christmas tradition for kids ages 3-6, no screen needed.\n\nLink in bio 🎄\n\n#adventforkids #christmasbooksforkids #christmascoloringbook #kidsbooks #screenfreeplay",
+  "music": "Silent Night (public domain), music box + bells",
+  "media_id": "metricool 446760626 (PENDING, scheduled 2026-11-29 20:00 America/New_York)",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=-784923410891387275",
+  "reel_manual": false,
+  "file": "reels/reel5_christmas_stars_advent_sundays.mp4",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-11-29",
+  "format": "story",
+  "book": "christmas-stars",
+  "idea": "Teaser for tonight's Advent reel",
+  "hook": "First Sunday of Advent",
+  "pages_used": [
+   4
+  ],
+  "caption": null,
+  "media_id": "18125925170285539",
+  "reel_manual": false,
+  "file": "stories/2026-11-29/story_advent_teaser.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-11-29",
+  "format": "story",
+  "book": "christmas-stars",
+  "idea": "Peek inside: owl Lumi flying with a star coloring page",
+  "hook": "Peek inside",
+  "pages_used": [
+   88
+  ],
+  "caption": null,
+  "media_id": "18118675172581811",
+  "reel_manual": false,
+  "file": "stories/2026-11-29/story_peek_inside.jpg",
+  "via": "windsor"
  }
 ]
