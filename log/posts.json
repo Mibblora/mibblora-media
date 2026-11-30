@@ -323,5 +323,59 @@
   "reel_manual": false,
   "file": "stories/2026-11-29/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-11-30",
+  "format": "reel",
+  "book": "little-dino",
+  "idea": "Look inside: meet the 4 dinosaurs + fun facts page",
+  "hook": "Got a little dino fan?",
+  "hook_formula": 2,
+  "pages_used": [
+   19,
+   23,
+   39,
+   59,
+   85,
+   4,
+   "cover"
+  ],
+  "caption": "Got a little dino fan? Here's a peek inside 🦖\n\nMeet T. rex, Triceratops, Stegosaurus and Ankylosaurus across 40 coloring pages, with simple fun facts about each one. A cozy dinosaur coloring book for kids ages 3-6 and a sweet screen-free gift idea.\n\nLink in bio\n\n#dinosaurcoloringbook #dinosaurgifts #kidscoloringbook #coloringbookforkids #giftsforkids",
+  "music": "original playful marimba tune with woodblock/shaker (tools/2026-11-30/music.py)",
+  "media_id": "metricool post 448333858 (PENDING, 20:00 America/New_York)",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=1679322048530368726",
+  "reel_manual": false,
+  "file": "reels/reel6_little_dino_look_inside.mp4",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-11-30",
+  "format": "story",
+  "book": "little-dino",
+  "idea": "Teaser for tonight's dino reel",
+  "hook": "New reel tonight",
+  "pages_used": [
+   19
+  ],
+  "caption": null,
+  "media_id": "18173661601484955",
+  "reel_manual": false,
+  "file": "stories/2026-11-30/story_dino_teaser.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-11-30",
+  "format": "story",
+  "book": "little-dino",
+  "idea": "Peek inside: T. rex under the moon coloring page",
+  "hook": "Peek inside",
+  "pages_used": [
+   29
+  ],
+  "caption": null,
+  "media_id": "18116368862266147",
+  "reel_manual": false,
+  "file": "stories/2026-11-30/story_peek_inside.jpg",
+  "via": "windsor"
  }
 ]
