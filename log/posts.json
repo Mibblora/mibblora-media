@@ -484,5 +484,65 @@
   "reel_manual": false,
   "file": "stories/2026-12-04/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-12-05",
+  "format": "carousel",
+  "book": "all",
+  "idea": "Stocking stuffers for little artists",
+  "hook": "Stocking stuffers for little artists",
+  "hook_formula": 2,
+  "pages_used": {
+   "enchanted-forest": [
+    62,
+    "cover"
+   ],
+   "christmas-stars": [
+    14,
+    "cover"
+   ],
+   "little-dino": [
+    83,
+    "cover"
+   ],
+   "unicorns": [
+    38,
+    "cover"
+   ]
+  },
+  "caption": "Stocking stuffers for little artists 🎄\n\nSwipe to find the right coloring book for your kid: forest friends, Christmas stars, dinosaurs or unicorns. Small, screen-free Christmas gifts for kids ages 3-6 that fit right in the stocking.\n\nLink in bio\n\n#stockingstuffers #christmasgiftsforkids #coloringbookforkids #kidsbooks #screenfreeplay",
+  "media_id": "metricool 455726167 (PENDING, scheduled 2026-12-05 20:00 America/New_York)",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=-3886096665085589024",
+  "reel_manual": false,
+  "files": "posts/2026-12-05/01-07*.jpg",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-12-05",
+  "format": "story",
+  "book": "all",
+  "idea": "Teaser for tonight's stocking stuffers carousel",
+  "hook": "Stocking stuffers",
+  "pages_used": [],
+  "caption": null,
+  "media_id": "17998776006058256",
+  "reel_manual": false,
+  "file": "stories/2026-12-05/story_stocking_teaser.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-12-05",
+  "format": "story",
+  "book": "christmas-stars",
+  "idea": "Peek inside: penguin with snowball coloring page",
+  "hook": "Peek inside",
+  "pages_used": [
+   66
+  ],
+  "caption": null,
+  "media_id": "17916214110583874",
+  "reel_manual": false,
+  "file": "stories/2026-12-05/story_peek_inside.jpg",
+  "via": "windsor"
  }
 ]
