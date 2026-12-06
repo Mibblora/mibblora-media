@@ -37,3 +37,21 @@ Peers
 Potential partners
 - @noodlenutskidsbooks: reviews new picture books. Source: bookriot.com
 - @whatshouldireadtomykid: literacy specialist and mom, kids' book recs. Source: booksforward.com
+
+## 2026-12-06
+
+Reach
+- @AllieNoFlashCards: Allie, No Time For Flash Cards, big preschool activities and books account. Source: notimeforflashcards.com
+- @kristinatoddlerapproved: Toddler Approved, toddler/preschool activities. Source: notimeforflashcards.com
+- @jeanvanthul: Jean Van't Hul, The Artful Parent, kids' art and drawing. Source: redtedart.com
+- @tinkerlab: Tinkerlab, kids' art and creativity prompts. Source: redtedart.com
+- @growingbookbybook: Jodie, early literacy and picture-book activities. Source: growingbookbybook.com
+
+Peers
+- @maistorybooklibrary: Maya, picture-book reviews and summaries. Source: writingtipsoasis.com
+- @whatwereadtogether: Leigh, family read-alouds. Source: growingbookbybook.com
+- @book.nerd.mommy: mom, teacher and writer, reading lists by age. Source: writingtipsoasis.com
+
+Potential partners
+- @kidlitbrain: Jenna, KidLit picture-book recommendations for moms. Source: writingtipsoasis.com
+- @theadventuresofmsbsbusybees: Kellie, kindergarten teacher, classroom snapshots. Source: weareteachers.com
