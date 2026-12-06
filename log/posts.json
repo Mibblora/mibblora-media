@@ -544,5 +544,61 @@
   "reel_manual": false,
   "file": "stories/2026-12-05/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-12-06",
+  "format": "reel",
+  "book": "christmas-stars",
+  "idea": "Second Sunday of Advent: before/after coloring, Pippa the hedgehog (coloring page 28 wipes into story picture 26), then 3 Pippa coloring pages and cover end card",
+  "hook": "Watch this hedgehog come to life",
+  "hook_formula": "8",
+  "pages_used": [
+   28,
+   26,
+   44,
+   32,
+   46,
+   "cover"
+  ],
+  "caption": "Watch this hedgehog come to life ✨\n\nIt's the second Sunday of Advent, so tonight is Pippa's story. Read it together, then let your little one color Pippa's page. A cozy Christmas coloring book for kids ages 3-6 with 4 stories and 40 pages to color.\n\nLink in bio 🎄\n\n#adventsunday #christmascoloringbook #coloringbookforkids #kidschristmasbooks #screenfreeplay",
+  "music": "O Christmas Tree (O Tannenbaum, traditional, public domain), newly synthesized celesta + bells + sleigh shaker (tools/2026-12-06/music.py)",
+  "media_id": "metricool 456765087",
+  "scheduled_for": "2026-12-06T20:00:00-05:00",
+  "status": "PENDING",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=4491630387973212784",
+  "reel_manual": false,
+  "file": "reels/reel9_christmas_stars_advent2_before_after.mp4",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-12-06",
+  "format": "story",
+  "book": "christmas-stars",
+  "idea": "Teaser for tonight's reel: Pippa before/after split",
+  "hook": "Watch Pippa come to life",
+  "pages_used": [
+   28,
+   26
+  ],
+  "caption": null,
+  "media_id": "18120886595027740",
+  "reel_manual": false,
+  "file": "stories/2026-12-06/story_before_after_teaser.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-12-06",
+  "format": "story",
+  "book": "christmas-stars",
+  "idea": "Peek inside: Pippa sleeping with bunny coloring page",
+  "hook": "Peek inside",
+  "pages_used": [
+   40
+  ],
+  "caption": null,
+  "media_id": "18063843863555512",
+  "reel_manual": false,
+  "file": "stories/2026-12-06/story_peek_inside.jpg",
+  "via": "windsor"
  }
 ]
