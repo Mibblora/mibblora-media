@@ -600,5 +600,59 @@
   "reel_manual": false,
   "file": "stories/2026-12-06/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-12-07",
+  "format": "reel",
+  "book": "little-dino",
+  "idea": "Before/after coloring: T. rex page 13 wipes from blank into a digitally colored version (flood fill in cover colors, tools/2026-12-07/color_page.py), then pages 35, 55, 79 and cover end card",
+  "hook": "Blank page to big roar",
+  "hook_formula": "4",
+  "pages_used": [
+   13,
+   35,
+   55,
+   79,
+   "cover"
+  ],
+  "caption": "Blank page to big roar 🦖\n\nHere's one T. rex page from Little Dino Coloring Journey, before and after a splash of color. Inside you'll find 40 dinosaur coloring pages with T. rex, Triceratops, Stegosaurus and Ankylosaurus, plus simple fun facts. A screen-free dinosaur coloring book for kids ages 3-6.\n\nLink in bio\n\n#dinosaurcoloringbook #trex #coloringbookforkids #screenfreeplay #giftsforkids",
+  "music": "original bouncy glockenspiel + plucked bass + toms/claps, G major 124 bpm (tools/2026-12-07/music.py)",
+  "media_id": "metricool 458321881",
+  "scheduled_for": "2026-12-07T20:00:00-05:00",
+  "status": "PENDING",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=7773607170759936485",
+  "reel_manual": false,
+  "file": "reels/reel10_little_dino_before_after.mp4",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-12-07",
+  "format": "story",
+  "book": "little-dino",
+  "idea": "Teaser for tonight's reel: T. rex before/after split",
+  "hook": "Blank page to big roar",
+  "pages_used": [
+   13
+  ],
+  "caption": null,
+  "media_id": "17913990369666971",
+  "reel_manual": false,
+  "file": "stories/2026-12-07/story_before_after_teaser.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-12-07",
+  "format": "story",
+  "book": "little-dino",
+  "idea": "Peek inside: Ankylosaurus in the desert coloring page",
+  "hook": "Peek inside",
+  "pages_used": [
+   77
+  ],
+  "caption": null,
+  "media_id": "18186223954437473",
+  "reel_manual": false,
+  "file": "stories/2026-12-07/story_peek_inside.jpg",
+  "via": "windsor"
  }
 ]
