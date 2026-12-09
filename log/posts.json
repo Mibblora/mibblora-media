@@ -654,5 +654,57 @@
   "reel_manual": false,
   "file": "stories/2026-12-07/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-12-09",
+  "format": "reel",
+  "book": "enchanted-forest",
+  "idea": "3 reasons kids love it: 1 cozy story to read together (story pic 4), 2 then color the same friend (Mila coloring page 8), 3 one picture per page with blank backs (page 78); hook on all-friends story picture 27, cover end card",
+  "hook": "3 reasons kids love this book",
+  "hook_formula": "3",
+  "pages_used": [
+   27,
+   4,
+   8,
+   78,
+   "cover"
+  ],
+  "caption": "3 reasons kids love this Christmas book 🎄\n\nFirst a cozy story to read together. Then they color the same little friend they just met. And every picture has its own page with a blank back, so they can use all their favorite colors.\n\nA Christmas coloring book for kids ages 3-6 with 4 stories and 40 coloring pages.\n\nLink in bio\n\n#christmascoloringbook #coloringbookforkids #christmasgiftsforkids #kidsbooks #screenfreeactivities",
+  "music": "Joy to the World (Watts/Mason 1839, public domain), newly synthesized glockenspiel/celesta + bells + sleigh shaker (tools/2026-12-09/music.py)",
+  "media_id": "metricool post 461383277 (PENDING, 20:00 America/New_York)",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=7299674967411999370",
+  "reel_manual": false,
+  "file": "reels/reel11_enchanted_forest_3_reasons.mp4",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-12-09",
+  "format": "story",
+  "book": "enchanted-forest",
+  "idea": "Teaser for tonight's reel: all 4 friends story picture",
+  "hook": "3 reasons kids love this book",
+  "pages_used": [
+   27
+  ],
+  "caption": null,
+  "media_id": "17959489014279636",
+  "reel_manual": false,
+  "file": "stories/2026-12-09/story_3_reasons_teaser.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-12-09",
+  "format": "story",
+  "book": "enchanted-forest",
+  "idea": "Peek inside: sleepy deer and bunny coloring page",
+  "hook": "Peek inside",
+  "pages_used": [
+   88
+  ],
+  "caption": null,
+  "media_id": "18198577027398834",
+  "reel_manual": false,
+  "file": "stories/2026-12-09/story_peek_inside.jpg",
+  "via": "windsor"
  }
 ]
