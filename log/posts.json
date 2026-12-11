@@ -706,5 +706,59 @@
   "reel_manual": false,
   "file": "stories/2026-12-09/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-12-11",
+  "format": "reel",
+  "book": "christmas-stars",
+  "idea": "Bedtime story idea for December evenings: hook on penguin-under-the-moon coloring page 68, 1 read one short story (Bruno story picture 27), 2 pick tomorrow's coloring page (page 24), 3 lights out (sleeping owl page 90), cover end card",
+  "hook": "One more story, please?",
+  "hook_formula": "12",
+  "pages_used": [
+   68,
+   27,
+   24,
+   90,
+   "cover"
+  ],
+  "caption": "One more story, please? 🌙\n\nA cozy December bedtime idea: read one short Christmas story together, let them pick tomorrow's coloring page, then lights out. The Secret of the Christmas Stars has 4 Christmas stories and 40 coloring pages for kids ages 3-6.\n\nLink in bio\n\n#christmascoloringbook #bedtimestories #christmasbooksforkids #coloringbookforkids #screenfreeactivities",
+  "music": "Brahms' Lullaby (Wiegenlied, Brahms 1868, public domain), newly synthesized music box + soft bass + bell shimmer (tools/2026-12-11/music.py)",
+  "media_id": "metricool 464423119",
+  "scheduled_for": "2026-12-11T20:00:00-05:00",
+  "status": "PENDING",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=-8438721284716802362",
+  "reel_manual": false,
+  "file": "reels/reel12_christmas_stars_bedtime.mp4",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-12-11",
+  "format": "story",
+  "book": "christmas-stars",
+  "idea": "Teaser for tonight's reel: Bruno with lantern story picture",
+  "hook": "One more story, please?",
+  "pages_used": [
+   27
+  ],
+  "caption": null,
+  "media_id": "17992365407880802",
+  "reel_manual": false,
+  "file": "stories/2026-12-11/story_bedtime_teaser.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-12-11",
+  "format": "story",
+  "book": "christmas-stars",
+  "idea": "Peek inside: sleepy polar bear with bunny coloring page",
+  "hook": "Peek inside",
+  "pages_used": [
+   18
+  ],
+  "caption": null,
+  "media_id": "18199578184415267",
+  "reel_manual": false,
+  "file": "stories/2026-12-11/story_peek_inside.jpg",
+  "via": "windsor"
  }
 ]
