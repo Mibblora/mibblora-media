@@ -760,5 +760,69 @@
   "reel_manual": false,
   "file": "stories/2026-12-11/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-12-12",
+  "format": "carousel",
+  "book": "all",
+  "idea": "Keep kids busy over winter break: 8-slide parent tip carousel, 5 screen-free ideas (1 start with a story, 2 color a new friend, 3 dino hour, 4 quiet time, 5 home gallery), recap with all 4 covers + Link in bio",
+  "hook": "Keep them busy over winter break",
+  "hook_formula": 14,
+  "pages_used": {
+   "enchanted-forest": [
+    48,
+    64,
+    46,
+    "cover"
+   ],
+   "christmas-stars": [
+    62,
+    16,
+    "cover"
+   ],
+   "little-dino": [
+    41,
+    "cover"
+   ],
+   "unicorns": [
+    74,
+    14,
+    "cover"
+   ]
+  },
+  "caption": "Keep them busy over winter break ❄️\n\nLong days at home with little ones? Swipe for 5 cozy, screen-free ideas: a short story after breakfast, a new friend to color, dino hour, quiet time and a little home gallery. Easy winter break activities for kids ages 3-6.\n\nSave this for the slow days 🎨\n\n#winterbreak #screenfreeplay #kidsactivities #coloringbookforkids #kidsbooks",
+  "media_id": "metricool 465532922 (PENDING, scheduled 2026-12-12 20:00 America/New_York)",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=4602302012707128031",
+  "reel_manual": false,
+  "files": "posts/2026-12-12/01-08*.jpg",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-12-12",
+  "format": "story",
+  "book": "all",
+  "idea": "Teaser for tonight's carousel: cover slide",
+  "hook": "New post tonight on our profile",
+  "pages_used": [],
+  "caption": null,
+  "media_id": "17922899982535804",
+  "reel_manual": false,
+  "file": "stories/2026-12-12/story_winter_break_teaser.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-12-12",
+  "format": "story",
+  "book": "little-dino",
+  "idea": "Peek inside: Ankylosaurus under the full moon coloring page",
+  "hook": "Peek inside",
+  "pages_used": [
+   91
+  ],
+  "caption": null,
+  "media_id": "17960788278279171",
+  "reel_manual": false,
+  "file": "stories/2026-12-12/story_peek_inside.jpg",
+  "via": "windsor"
  }
 ]
