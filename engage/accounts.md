@@ -55,3 +55,21 @@ Peers
 Potential partners
 - @kidlitbrain: Jenna, KidLit picture-book recommendations for moms. Source: writingtipsoasis.com
 - @theadventuresofmsbsbusybees: Kellie, kindergarten teacher, classroom snapshots. Source: weareteachers.com
+
+## 2026-12-13
+
+Reach
+- @misskindergarten: Hadar Hartstein, kindergarten teacher, co-runs @targetteachers. Source: kindercraze.com
+- @adayinfirstgrade: Kristen Smith, kindergarten teacher, Montessori/Reggio-inspired activities. Source: kindercraze.com
+- @ihaveabook4that: Megan, diverse kids' books, #augustkidlitchallenge. Source: booksforward.com, growingbookbybook.com
+- @funcraftskids: kids' craft curators, feature craft ideas. Source: redtedart.com
+- @the.book.report: Michelle, mom of six, book recs for every age. Source: booksforward.com
+
+Peers
+- @toddlers.who.read: toddler reading content. Source: growingbookbybook.com
+- @happily.ever.elephants: Lauren, kids' books with quotes and lists. Source: booksforward.com
+- @pinkstripeysocks: Leslie, easy kids' crafts. Source: redtedart.com
+
+Potential partners
+- @evieslearninglibrary: literacy and reading activities plus book recs. Source: booksforward.com
+- @letsplayschool: homeschool mom, Let's Play School subscription and book club. Source: detroitmom.com
