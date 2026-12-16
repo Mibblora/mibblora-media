@@ -932,5 +932,58 @@
   "reel_manual": false,
   "file": "stories/2026-12-14/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-12-16",
+  "book": "little-dino",
+  "reel_manual": false,
+  "format": "reel",
+  "idea": "3 reasons kids love it: 1 dinos in raincoats/sunglasses/backpacks (47, 15, 65), 2 dino eggs to color (51, 71), 3 simple dino facts (43, fact from page 7). Hook and end card: cover. Music: original ukulele pluck + xylophone, F major 116 bpm, 15.6 s",
+  "hook": "3 reasons dino fans love this",
+  "hook_formula": 3,
+  "pages_used": [
+   47,
+   15,
+   65,
+   51,
+   71,
+   43,
+   "cover"
+  ],
+  "caption": "3 reasons dino fans love this coloring book 🦖\n\nA Triceratops in a raincoat. Big spotted eggs to color any way they like. And simple dinosaur facts you can read to them while they color.\n\nLittle Dino Coloring Journey has 40 dinosaur coloring pages for kids ages 3-6.\n\nLink in bio\n\n#dinosaurcoloringbook #triceratops #coloringbookforkids #dinosaurfacts #screenfreekids",
+  "media_id": "metricool 471736977 (PENDING, scheduled 2026-12-16 20:00 America/New_York)",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=2865183109187125653",
+  "file": "reels/reel15_little_dino_3_reasons.mp4",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-12-16",
+  "book": "little-dino",
+  "reel_manual": false,
+  "format": "story",
+  "idea": "Teaser for tonight's reel: Triceratops in a raincoat",
+  "hook": "3 reasons dino fans love this",
+  "pages_used": [
+   47
+  ],
+  "caption": null,
+  "media_id": "18393957151224543",
+  "file": "stories/2026-12-16/story_3_reasons_teaser.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-12-16",
+  "book": "little-dino",
+  "reel_manual": false,
+  "format": "story",
+  "idea": "Peek inside: T. rex at the waterfall coloring page",
+  "hook": "Peek inside",
+  "pages_used": [
+   21
+  ],
+  "caption": null,
+  "media_id": "18000085491020352",
+  "file": "stories/2026-12-16/story_peek_inside.jpg",
+  "via": "windsor"
  }
 ]
