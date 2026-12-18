@@ -985,5 +985,61 @@
   "media_id": "18000085491020352",
   "file": "stories/2026-12-16/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-12-18",
+  "format": "reel",
+  "book": "christmas-stars+enchanted-forest",
+  "idea": "Last call before Christmas without stating a cutoff date (Amazon cutoff only found on third-party blogs, not verified, so no date used): hook 'One week until Christmas' on EF fawn-with-gift page 86, CS penguin with gifts page 54 (4 stories in each book), EF fox with gift page 56 (40 pages, ages 3-6), CS owl with gift page 76 ('Order soon, not last minute', check Amazon delivery dates), end card both covers 'Last call for Christmas gifts' + Link in bio. Music: Deck the Halls (traditional, public domain), music box + glockenspiel + bells, 14.4 s",
+  "hook": "One week until Christmas",
+  "hook_formula": 9,
+  "pages_used": {
+   "enchanted-forest": [
+    86,
+    56,
+    "cover"
+   ],
+   "christmas-stars": [
+    54,
+    76,
+    "cover"
+   ]
+  },
+  "caption": "One week until Christmas. Still need a little gift? 🎄\n\nTwo cozy Christmas coloring books for kids ages 3-6. Each one has 4 short stories to read together and 40 big pages to color. A screen-free gift for Christmas morning and the quiet days after.\n\nDelivery times vary, so check the date on Amazon before you order. Link in bio ✨\n\n#christmascoloringbook #coloringbookforkids #lastminutegifts #screenfreekids #giftsforkids",
+  "media_id": "metricool 475023364 (PENDING, scheduled 2026-12-18 20:00 America/New_York)",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=-5311295441625854403",
+  "reel_manual": false,
+  "file": "reels/reel16_christmas_books_one_week.mp4",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-12-18",
+  "format": "story",
+  "book": "christmas-stars+enchanted-forest",
+  "idea": "Teaser for tonight's reel: both covers, 'One week until Christmas'",
+  "hook": "One week until Christmas",
+  "pages_used": [
+   "cover"
+  ],
+  "caption": null,
+  "media_id": "18244170358316564",
+  "reel_manual": false,
+  "file": "stories/2026-12-18/story_one_week_teaser.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-12-18",
+  "format": "story",
+  "book": "christmas-stars",
+  "idea": "Peek inside: polar bear holding a star coloring page",
+  "hook": "Peek inside",
+  "pages_used": [
+   10
+  ],
+  "caption": null,
+  "media_id": "18004878117010670",
+  "reel_manual": false,
+  "file": "stories/2026-12-18/story_peek_inside.jpg",
+  "via": "windsor"
  }
 ]
