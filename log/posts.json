@@ -1041,5 +1041,69 @@
   "reel_manual": false,
   "file": "stories/2026-12-18/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-12-19",
+  "format": "carousel",
+  "book": "all",
+  "idea": "Last-minute gifts for ages 3-6: 8-slide gift guide by interest (animal lover = Enchanted Forest, star gazer = Christmas Stars, dino fan = Little Dino, unicorn dreamer = Unicorns), wrapping tip (book + crayons + note), recap with all 4 covers, 'check Amazon delivery date for your area' (no date promised) + Link in bio",
+  "hook": "Last-minute gifts for ages 3-6",
+  "hook_formula": 2,
+  "pages_used": {
+   "enchanted-forest": [
+    38,
+    82,
+    "cover"
+   ],
+   "christmas-stars": [
+    52,
+    60,
+    "cover"
+   ],
+   "little-dino": [
+    45,
+    "cover"
+   ],
+   "unicorns": [
+    46,
+    "cover"
+   ]
+  },
+  "caption": "Last-minute gifts for ages 3-6 🎁\n\nStill shopping for a little one? Swipe and pick by what they love: forest animals, Christmas stars, dinosaurs or unicorns. Each one is a screen-free coloring book gift for kids, and it's easy to wrap with a new box of crayons.\n\nCheck the Amazon delivery date for your area, then grab yours through the link in bio 🎄\n\n#lastminutegifts #christmasgiftsforkids #coloringbookforkids #kidsbooks #giftsforkids",
+  "media_id": "metricool 476243087 (PENDING, scheduled 2026-12-19 20:00 America/New_York)",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=-3918566676285274179",
+  "reel_manual": false,
+  "files": "posts/2026-12-19/01-08*.jpg",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-12-19",
+  "format": "story",
+  "book": "all",
+  "idea": "Teaser for tonight's carousel: cover slide, 'New post tonight on our profile'",
+  "hook": "Last-minute gifts for ages 3-6",
+  "pages_used": [
+   "cover"
+  ],
+  "caption": null,
+  "media_id": "18098800508181009",
+  "reel_manual": false,
+  "file": "stories/2026-12-19/story_gift_guide_teaser.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-12-19",
+  "format": "story",
+  "book": "enchanted-forest",
+  "idea": "Peek inside: fawn with lantern coloring page",
+  "hook": "Peek inside",
+  "pages_used": [
+   72
+  ],
+  "caption": null,
+  "media_id": "18115301045624976",
+  "reel_manual": false,
+  "file": "stories/2026-12-19/story_peek_inside.jpg",
+  "via": "windsor"
  }
 ]
