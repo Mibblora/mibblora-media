@@ -73,3 +73,21 @@ Peers
 Potential partners
 - @evieslearninglibrary: literacy and reading activities plus book recs. Source: booksforward.com
 - @letsplayschool: homeschool mom, Let's Play School subscription and book club. Source: detroitmom.com
+
+## 2026-12-20
+
+Reach
+- @livingmontessorinow: Deb Chitwood, Montessori teacher, activity ideas, themed shelves, printables. Source: reachformontessori.com
+- @themontessorinotebook: Simone Davies, author of The Montessori Toddler, in-depth Montessori parenting. Source: reachformontessori.com
+- @theconsciouskid: The Conscious Kid, children's books on diverse voices. Source: bookriot.com
+- @applesandabcs: Michelle Griffo, hands-on crafts and activities, co-runs @targetteachers. Source: teacherlists.com, educationtothecore.com
+- @handmadecharlotte: Handmade Charlotte, kids' crafts and family DIY. Source: redtedart.com
+
+Peers
+- @montessori_parent: small account, AMI-trained assistant and toy retailer, play and room set-up tips. Source: reachformontessori.com
+- @greatfamilyreads: MaryAnne, family reading and picture books. Source: growingbookbybook.com
+- @inspire_labs: Trisha, Inspiration Laboratories, picture books plus activities. Source: growingbookbybook.com
+
+Potential partners
+- @mrschavezreads: Lis, teacher's kids' book account (Picture Book of the Day team). Source: growingbookbybook.com
+- @schoolathomeandbeyond: Markëta, Montessori homeschool, hands-on activities. Source: reachformontessori.com, aleteia.org
