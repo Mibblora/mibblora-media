@@ -1105,5 +1105,57 @@
   "reel_manual": false,
   "file": "stories/2026-12-19/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-12-20",
+  "format": "reel",
+  "book": "christmas-stars",
+  "idea": "Fourth Sunday of Advent: bear with lantern p12 'Light the fourth candle tonight', penguin with star p50 'Read one star story' (4 stories, 4 little friends), hedgehog decorating tree p38 'Then color together' (40 pages, ages 3-6), owl under stars p78 '5 days until Christmas' (a calm night, no screens), end card cover 'Stories by candlelight' + Link in bio. Music: The First Noel (traditional, public domain), newly synthesized music box + bass + star-bell shimmer, 14.4 s",
+  "hook": "Light the fourth candle tonight",
+  "hook_formula": 12,
+  "pages_used": [
+   12,
+   50,
+   38,
+   78,
+   "cover"
+  ],
+  "caption": "Light the fourth candle tonight 🕯️\n\nOne last Advent Sunday before Christmas. Read one short star story together, then color a page while it's still fresh in their mind. 4 stories and 40 coloring pages, made for kids ages 3-6.\n\nA calm, screen-free evening for the whole family. Link in bio ✨\n\n#adventforkids #christmasstorybook #christmascoloringbook #kidsbooks #screenfreekids",
+  "music": "The First Noel (traditional, public domain), newly synthesized music box + warm bass + bell shimmer (tools/2026-12-20/music.py)",
+  "media_id": "metricool 477412579 (PENDING, scheduled 2026-12-20 20:00 America/New_York)",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=-5886314277789217099",
+  "reel_manual": false,
+  "file": "reels/reel17_christmas_stars_advent4.mp4",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-12-20",
+  "format": "story",
+  "book": "christmas-stars",
+  "idea": "Teaser for tonight's Advent reel: cover, 'Fourth Sunday of Advent', 'Stories by candlelight'",
+  "hook": "Fourth Sunday of Advent",
+  "pages_used": [
+   "cover"
+  ],
+  "caption": null,
+  "media_id": "18111179981334093",
+  "reel_manual": false,
+  "file": "stories/2026-12-20/story_advent4_teaser.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-12-20",
+  "format": "story",
+  "book": "christmas-stars",
+  "idea": "Peek inside: owl and bunny under a lantern coloring page",
+  "hook": "Peek inside",
+  "pages_used": [
+   86
+  ],
+  "caption": null,
+  "media_id": "18125474269978350",
+  "reel_manual": false,
+  "file": "stories/2026-12-20/story_peek_inside.jpg",
+  "via": "windsor"
  }
 ]
