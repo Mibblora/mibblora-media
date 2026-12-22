@@ -1157,5 +1157,57 @@
   "reel_manual": false,
   "file": "stories/2026-12-20/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-12-22",
+  "format": "reel",
+  "book": "enchanted-forest",
+  "idea": "Winter break coloring: one page per winter-break moment. Kitten with snowman p62 'Winter break starts now' (one cozy page a day), fox on sled p46 'Snow day? Color a sled ride' (40 pages for ages 3-6), kitten napping by moonlit window p60 'Quiet hour after lunch' (no screens needed), fawn and bunny asleep p88 'Bedtime? Read one story' (4 cozy forest stories), end card cover 'Winter break coloring' + Link in bio. Music: original self-composed winter waltz, celesta + bass + sleigh-bell shaker, 14.4 s",
+  "hook": "Winter break starts now",
+  "hook_formula": 2,
+  "pages_used": [
+   62,
+   46,
+   60,
+   88,
+   "cover"
+  ],
+  "caption": "Winter break starts now. Here's a cozy coloring plan for ages 3-6 ❄️\n\nA snowman in the morning, a sled ride on a snowy afternoon, a quiet page after lunch and one short story at bedtime. Christmas in the Enchanted Forest has 4 cozy stories and 40 coloring pages for kids ages 3-6, a screen-free way to fill the slow days.\n\nLink in bio 🦊\n\n#winterbreakactivities #coloringbookforkids #christmascoloringbook #screenfreekids #kidsbooks",
+  "music": "original melody (self-composed), celesta + soft bass + sleigh-bell shaker (tools/2026-12-22/music.py)",
+  "media_id": "metricool 481128168 (PENDING, scheduled 2026-12-22 20:00 America/New_York)",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=-5655409867108563447",
+  "reel_manual": false,
+  "file": "reels/reel18_enchanted_forest_winter_break.mp4",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-12-22",
+  "format": "story",
+  "book": "enchanted-forest",
+  "idea": "Teaser for tonight's reel: cover, 'Winter break coloring', 'One cozy page a day'",
+  "hook": "Winter break coloring",
+  "pages_used": [
+   "cover"
+  ],
+  "caption": null,
+  "media_id": "18085028774390679",
+  "reel_manual": false,
+  "file": "stories/2026-12-22/story_winter_break_teaser.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-12-22",
+  "format": "story",
+  "book": "enchanted-forest",
+  "idea": "Peek inside: little fox and owl in the snowy forest coloring page",
+  "hook": "Peek inside",
+  "pages_used": [
+   40
+  ],
+  "caption": null,
+  "media_id": "18052797956835189",
+  "reel_manual": false,
+  "file": "stories/2026-12-22/story_peek_inside.jpg",
+  "via": "windsor"
  }
 ]
