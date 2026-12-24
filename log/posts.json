@@ -1209,5 +1209,54 @@
   "reel_manual": false,
   "file": "stories/2026-12-22/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-12-24",
+  "format": "image",
+  "book": "brand",
+  "idea": "Merry Christmas from Mibblora: gold star, 'Merry Christmas / from all of us at Mibblora', all 4 live covers small in a row, thank-you line, no hard sell",
+  "hook": "Merry Christmas from all of us at Mibblora",
+  "pages_used": [
+   "cover enchanted-forest",
+   "cover christmas-stars",
+   "cover little-dino",
+   "cover unicorns"
+  ],
+  "caption": "Merry Christmas from all of us at Mibblora 🎄\n\nThank you for coloring, reading and dreaming with us this year. We hope tonight brings a cozy story, a quiet page to color and lots of time together with your little ones.\n\nOur story and coloring books for ages 3-6 are linked in bio ✨\n\n#merrychristmas #christmaseve #coloringbookforkids #kidsbooks #bedtimestories",
+  "media_id": "metricool 484711402 (scheduled 2026-12-24 20:00 America/New_York, PENDING)",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=-3423801573239796435",
+  "reel_manual": false,
+  "file": "posts/2026-12-24/merry_christmas.jpg",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-12-24",
+  "format": "story",
+  "book": "brand",
+  "idea": "Merry Christmas greeting + today's post visual, 'New post on our profile'",
+  "hook": "Merry Christmas",
+  "pages_used": [
+   "cover"
+  ],
+  "caption": null,
+  "media_id": "18085684244726946",
+  "reel_manual": false,
+  "file": "stories/2026-12-24/story_merry_christmas.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-12-24",
+  "format": "story",
+  "book": "enchanted-forest",
+  "idea": "Christmas Eve page: fawn with presents coloring page, 'One cozy page before bed'",
+  "hook": "Christmas Eve page",
+  "pages_used": [
+   86
+  ],
+  "caption": null,
+  "media_id": "18096758594228395",
+  "reel_manual": false,
+  "file": "stories/2026-12-24/story_christmas_eve_page.jpg",
+  "via": "windsor"
  }
 ]
