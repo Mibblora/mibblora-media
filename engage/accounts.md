@@ -91,3 +91,21 @@ Peers
 Potential partners
 - @mrschavezreads: Lis, teacher's kids' book account (Picture Book of the Day team). Source: growingbookbybook.com
 - @schoolathomeandbeyond: Markëta, Montessori homeschool, hands-on activities. Source: reachformontessori.com, aleteia.org
+
+## 2026-12-27
+
+Reach
+- @thedadlab: The Dad Lab, dad-run STEAM activity videos for kids. Source: brit.co
+- @leftbraincraftbrain: Left Brain Craft Brain, STEM plus arts and crafts. Source: brit.co
+- @pocketfulofprimary: Michelle Emerson, primary teacher tips and activities. Source: educationtothecore.com
+- @leeandlow: Lee & Low Books, diverse children's book publisher, titles and lesson plans. Source: bookriot.com
+- @dsantat: Dan Santat, picture book author and illustrator. Source: bookriot.com
+
+Peers
+- @macntaters_playlearngrow: Mac-n-Taters Play.Learn.Grow, themed activity units (e.g. dinosaurs). Source: brit.co
+- @cara.raisingkinley: Cara, preschool activities with materials lists. Source: brit.co
+- @mamaspicemagic: Mama Spice, daily crafts, sensory play, books. Source: happytoddlerplaytime.com
+
+Potential partners
+- @queendomteaching: Dawnavyn M. James, kindergarten teacher, book discussions with students. Source: bookriot.com
+- @malekindergartenteacher: Chad Boender, kindergarten teacher, Michigan. Source: educationtothecore.com
