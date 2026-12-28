@@ -1360,5 +1360,55 @@
   "reel_manual": false,
   "file": "stories/2026-12-27/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-12-28",
+  "format": "reel",
+  "book": "little-dino",
+  "idea": "Monday rotation. Meet the 4 dinos (audience call-out, hook formula #2/#5): T. rex p25 'Which dino is your kid?' (T. rex: the mighty meat eater), Triceratops p49 'Three horns? Triceratops!' (Means \"three-horned face\"), Stegosaurus p69 'Back plates? Stegosaurus!' (Means \"roof lizard\"), Ankylosaurus p89 'Tail club? Ankylosaurus!' (Armored like a knight), end card cover 'Which dino is yours?' + Link in bio + '4 dinos, 40 coloring pages'. Facts from the book's fact pages 4-11. Own marimba tune G major 120 bpm, 14.4 s. Scheduled 20:00 America/New_York.",
+  "hook": "Which dino is your kid?",
+  "pages_used": [
+   25,
+   49,
+   69,
+   89,
+   "cover"
+  ],
+  "caption": "Which dino is your kid? 🦖\n\nT. rex, the mighty meat eater. Triceratops with three horns. Stegosaurus with its back plates. Ankylosaurus with a tail club. Little Dino Coloring Journey has 40 dinosaur coloring pages plus fun dino facts for kids ages 3-6.\n\nLink in bio.\n\n#dinosaurcoloringbook #coloringbookforkids #dinosaurlover #preschoolactivities #screenfreeplay",
+  "media_id": "metricool 490688295 (PENDING)",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=8246366&openWithPostUuid=6859240408940498422",
+  "reel_manual": false,
+  "file": "reels/reel21_little_dino_which_dino.mp4",
+  "via": "metricool"
+ },
+ {
+  "date": "2026-12-28",
+  "format": "story",
+  "book": "little-dino",
+  "idea": "Teaser: cover, 'Which dino is your kid?', 'T. rex, Triceratops, Stegosaurus...', 'New reel tonight on our profile'",
+  "hook": "Which dino is your kid?",
+  "pages_used": [
+   "cover"
+  ],
+  "caption": "",
+  "media_id": "18125609674992996",
+  "reel_manual": false,
+  "file": "stories/2026-12-28/story_which_dino_teaser.jpg",
+  "via": "windsor"
+ },
+ {
+  "date": "2026-12-28",
+  "format": "story",
+  "book": "little-dino",
+  "idea": "Peek inside: Triceratops in spring blossoms, 'Meet Triceratops'",
+  "hook": "Peek inside",
+  "pages_used": [
+   33
+  ],
+  "caption": "",
+  "media_id": "18104059556405220",
+  "reel_manual": false,
+  "file": "stories/2026-12-28/story_peek_inside.jpg",
+  "via": "windsor"
  }
 ]
