@@ -1410,5 +1410,58 @@
   "reel_manual": false,
   "file": "stories/2026-12-28/story_peek_inside.jpg",
   "via": "windsor"
+ },
+ {
+  "date": "2026-12-30",
+  "format": "reel",
+  "book": "unicorns",
+  "idea": "Wednesday rotation, seasonal: a kid-sized early New Year's Eve. Happy jumping unicorn p24 'New Year's Eve at 7 pm?' (A kid-sized countdown), unicorn with stars p40 'Color a party unicorn' (40 big coloring pages), unicorn under the moon p28 'Read one story together' (4 gentle unicorn stories), sleeping unicorn on a cloud p74 'Midnight can wait' (For ages 3-6), end card cover 'Happy New Year, little dreamers' + Link in bio. Original self-composed dreamy waltz, celesta + harp, D major 3/4, 14.4 s.",
+  "hook": "New Year's Eve at 7 pm?",
+  "hook_formula": "14",
+  "pages_used": [
+   24,
+   40,
+   28,
+   74,
+   "cover"
+  ],
+  "caption": "New Year's Eve at 7 pm? 🦄\n\nLittle ones rarely make it to midnight, so give them their own early countdown. Color a party unicorn, read one gentle story together, then off to sweet dreams. The Magical World of Unicorns has 40 big coloring pages and 4 unicorn stories for kids ages 3-6.\n\nLink in bio ✨\n\n#unicorncoloringbook #coloringbookforkids #newyearseve #screenfreeplay #kidsactivities",
+  "music": "original self-composed waltz, celesta + rolled harp + sparkle (tools/2026-12-30/music.py)",
+  "media_id": "not published automatically: Metricool monthly limit rule (19 of 20 used in December), MP4 + caption sent to owner for manual upload",
+  "reel_manual": true,
+  "file": "reels/reel22_unicorns_new_years_eve.mp4",
+  "via": "manual"
+ },
+ {
+  "date": "2026-12-30",
+  "format": "story",
+  "book": "unicorns",
+  "idea": "Teaser: cover, 'New Year's Eve at 7 pm?', 'A cozy unicorn countdown', 'Link in bio'",
+  "hook": "New Year's Eve at 7 pm?",
+  "pages_used": [
+   "cover"
+  ],
+  "caption": "",
+  "media_id": "17871746823678112",
+  "reel_manual": false,
+  "file": "stories/2026-12-30/story_new_years_eve_teaser.jpg",
+  "via": "windsor",
+  "note": "GitHub Pages URL could not be fetched by Instagram; published from raw.githubusercontent.com"
+ },
+ {
+  "date": "2026-12-30",
+  "format": "story",
+  "book": "unicorns",
+  "idea": "Peek inside: sleepy unicorn with a smiling star p22, 'Make a wish, little star'",
+  "hook": "Peek inside",
+  "pages_used": [
+   22
+  ],
+  "caption": "",
+  "media_id": "17973979098209761",
+  "reel_manual": false,
+  "file": "stories/2026-12-30/story_peek_inside.jpg",
+  "via": "windsor",
+  "note": "published from raw.githubusercontent.com"
  }
 ]
